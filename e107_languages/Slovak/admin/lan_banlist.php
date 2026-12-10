@@ -13,11 +13,11 @@
 */
 define("BANLAN_2", "V zozname žiadne zákazy.");
 define("BANLAN_3", "Existujúce zákazy");
-define("BANLAN_5", "Zadajte IP, emailovú adresu, alebo host");
+define("BANLAN_5", "Zadajte IP, e-mailovú adresu, alebo host");
 define("BANLAN_7", "Dôvod");
 define("BANLAN_8", "Zakázať užívateľa");
 define("BANLAN_9", "Zakázať užívateľov zo stránky");
-define("BANLAN_10", "IP / Email / Dôvod");
+define("BANLAN_10", "IP / E-mail / Dôvod");
 define("BANLAN_11", "Auto-zákaz: Viac ako 10 neplatných pokusov o prihlásenie");
 define("BANLAN_12", "Note: Reverse DNS is currently disabled; it must be enabled to allow banning by host. Banning by IP and email address will still function normally.");
 define("BANLAN_13", "Upozornenie: Pre vylúčenie užívateľa podľa užívateľského mena, choďte do administrácie užívateľov:");
@@ -123,5 +123,5 @@ define("BANLAN_122", "Blacklist");
 define("BANLAN_123", "Pridať na blacklist");
 define("BANLAN_124", "Expires");
 define("BANLAN_125", "Use my IP");
-define("BANLAN_126", "IP / Email");
+define("BANLAN_126", "IP / E-mail");
 define("BANLAN_127", "Delete all [x] failed logins from database	");

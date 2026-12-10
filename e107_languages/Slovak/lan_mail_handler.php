@@ -14,7 +14,7 @@ define("LANMAILH_2", "Toto je multi-part správa v MIME formáte.");
 define("LANMAILH_3", " nie je správne formátovaná");
 define("LANMAILH_4", "Server odmietol adresu");
 define("LANMAILH_5", "Žiadna odpoveď zo servera");
-define("LANMAILH_6", "Nenájdený emailový server.");
+define("LANMAILH_6", "Nenájdený e-mailový server.");
 define("LANMAILH_7", " je správny.");
 
 

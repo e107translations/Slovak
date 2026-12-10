@@ -22,7 +22,7 @@ define("SUBNEWSLAN_3", "Vaša príloha musí byť buď jpg, gif alebo png súbor
 define("SUBNEWSLAN_4", "Súbor je príliš veľký");
 define("SUBNEWSLAN_5", "Súbor obrázku");
 define("SUBNEWSLAN_6", "(jpg, gif alebo png)");
-define("SUBNEWSLAN_7", "Musíte vložiť vaše meno a emailovú adresu");
+define("SUBNEWSLAN_7", "Musíte vložiť vaše meno a e-mailovú adresu");
 define("SUBNEWSLAN_8", "Chyba pri nahrávaní obrázka");
 define("SUBNEWSLAN_9", "Kľúčové slová");
 define("SUBNEWSLAN_11", "Meta popis");

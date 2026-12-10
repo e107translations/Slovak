@@ -27,7 +27,7 @@ define("LAN_UL_035", "Musíte zadať popis");
 define("LAN_UL_036", "Musíte špecifikovať súbor na nahratie");
 define("LAN_UL_037", "Musíte špecifikovať kategórii");
 define("LAN_61", "Vaše meno:");
-define("LAN_112", "Emailová adresa:");
+define("LAN_112", "E-mailová adresa:");
 define("LAN_144", "Domovská stránka:");
 define("LAN_402", "Nahrávanie súborov je povolené iba registrovaným užívateľom.");
 define("LAN_404", "Ďakujeme. Váš súbor bol prijatý a po preverení bude zverejnený.");

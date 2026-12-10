@@ -25,7 +25,7 @@ define("CRELAN_11", "PclZip library offers compression and extraction functions 
 define("CRELAN_12", "PclTar ponúka schopnosť archivovať zoznam súborov alebo zložiek s/bez kompresiou. Archívy vytvorené spoločnosťou PclTar sú čitateľné pre väčšinu gzip/tar aplikácií ako aj Windows WinZip aplikáciou.");
 define("CRELAN_13", "TinyMCE je nezávislá platforma HTML WYSIWYG editora založeného na Javascripte, vydaného ako Open Source pod LGPL firmou Moxiecode Systems AB. Umožňuje konvertovať HTML textové polia alebo iné HTML značky podľa požiadaviek editora.");
 define("CRELAN_14", "Ikony použité v e107");
-define("CRELAN_15", "Plne podporovaný emailový prenos triedy pre PHP");
+define("CRELAN_15", "Plne podporovaný e-mailový prenos triedy pre PHP");
 define("CRELAN_16", "Menu systém použitý v Jayya téme");
 define("CRELAN_17", "Vyskakovací nástroj kalendára");
 define("CRELAN_18", "podpora PDF");

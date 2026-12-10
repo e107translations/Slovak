@@ -20,7 +20,7 @@ define("NT_LAN_LO_2", " odhlásený zo stránky");
 define("NT_LAN_FL_1", "Zákaz pre zahltenie");
 define("NT_LAN_FL_2", "IP adresa zakázaná kvôli zahlteniu");
 define("NT_LAN_SN_1", "Článok odoslaný");
-define("NT_LAN_ML_1", "Hromadné odoslanie emailov dokončené");
+define("NT_LAN_ML_1", "Hromadné odoslanie e-mailov dokončené");
 define("NT_LAN_NU_1", "Aktualizované");
 define("NT_LAN_ND_1", "Článok zmazaný");
 define("NT_LAN_ND_2", "Zmazaný článok s ID");

@@ -15,7 +15,7 @@ define("LAN_VALIDATE_0", "Neznáma chyba");
 define("LAN_VALIDATE_101", "Chýbajúca hodnota");
 define("LAN_VALIDATE_102", "Neočakávaný typ hodnoty");
 define("LAN_VALIDATE_103", "Nájdené neplatné znaky");
-define("LAN_VALIDATE_104", "Neplatná emailová adresa");
+define("LAN_VALIDATE_104", "Neplatná e-mailová adresa");
 define("LAN_VALIDATE_105", "Polia nesúhlasia");
 define("LAN_VALIDATE_131", "Príliš krátky reťazec");
 define("LAN_VALIDATE_132", "Príliš dlhý reťazec");

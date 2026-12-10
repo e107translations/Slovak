@@ -21,7 +21,7 @@ define("LAN_PM_6", "Správa");
 define("LAN_PM_7", "Smajlíci");
 define("LAN_PM_8", "Prílohy");
 define("LAN_PM_9", "Potvrdenie");
-define("LAN_PM_10", "Odoslať mi email, keď bude táto správa prečítaná");
+define("LAN_PM_10", "Odoslať mi e-mail, keď bude táto správa prečítaná");
 define("LAN_PM_11", "pridať ďaľšiu prílohu");
 define("LAN_PM_12", "Nemáte povolenie používať súkromné správy");
 define("LAN_PM_13", "Adresár s odoslanou poštou máte na {PERCENT}% plný, takže nemôžete odoslať SS, pokiaľ niektoré nevymažete");

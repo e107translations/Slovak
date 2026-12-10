@@ -21,7 +21,7 @@ define("NLLAN_68", "Definovaný nesprávny parameter");
 define("NLLAN_69", "Nedostupné žiadne odoslané newslettere.");
 define("NLLAN_70", "Vybraný newsletter neexistuje");
 define("NLLAN_72", "Zobraziť archív");
-define("NLLAN_73", "Zadajte svoj email");
+define("NLLAN_73", "Zadajte svoj e-mail");
 
 
 ?>

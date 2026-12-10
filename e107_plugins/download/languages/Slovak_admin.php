@@ -34,7 +34,7 @@ define("DOWLAN_11", "Kategória");
 define("DOWLAN_12", "Meno");
 define("DOWLAN_13", "Súbor");
 define("DOWLAN_15", "Autor");
-define("DOWLAN_16", "Email autora");
+define("DOWLAN_16", "E-mail autora");
 define("DOWLAN_17", "Web autora");
 define("DOWLAN_18", "Popis");
 define("DOWLAN_19", "Hlavný obrázok");
