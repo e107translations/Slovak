@@ -16,6 +16,3 @@ define("BLOGCAL_CONF1", "Mesiace/riadok");
 define("BLOGCAL_CONF2", "Odsadenie buniek");
 define("BLOGCAL_CONF4", "Nastavenie BlogCal menu");
 define("BLOGCAL_ARCHIV1", "Zvoľte archív");
-
-
-?>

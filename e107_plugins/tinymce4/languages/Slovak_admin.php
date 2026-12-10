@@ -9,11 +9,11 @@
 |        $Author: admin $
 +---------------------------------------------------------------+
 */
-define("TMCEALAN_1", "Paste as text by default");
-define("TMCEALAN_2", "Browser spellcheck");
-define("TMCEALAN_3", "Enable this if the browser internal spellchecker should be used.");
-define("TMCEALAN_4", "Visual Blocks");
-define("TMCEALAN_5", "Enable to make html blocks visible during editing.");
-define("TMCEALAN_6", "Code-Highlight CSS class.");
-define("TMCEALAN_7", "Use frontend style");
-define("TMCEALAN_8", "When enabled, the editor will use the style of the frontend theme. (when supported)");
+define("TMCEALAN_1", "Predvolene vkladať ako text");
+define("TMCEALAN_2", "Kontrola pravopisu prehliadača");
+define("TMCEALAN_3", "Zapnite, ak sa má používať kontrola pravopisu vstavaná v prehliadači.");
+define("TMCEALAN_4", "Vizuálne bloky");
+define("TMCEALAN_5", "Zapnite, aby boli počas úprav viditeľné HTML bloky.");
+define("TMCEALAN_6", "CSS trieda pre zvýraznenie kódu.");
+define("TMCEALAN_7", "Použiť štýl webu");
+define("TMCEALAN_8", "Ak je zapnuté, editor použije štýl témy webu. (ak je podporovaný)");

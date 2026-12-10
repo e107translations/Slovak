@@ -9,6 +9,7 @@
 |        $Author: Jimako $
 +---------------------------------------------------------------+
 */
+if (!defined("PAGE_NAME")) { define("PAGE_NAME", "Prehľad aktualít"); }
 define("LIST_MENU_1", "Aktuality na webe");
 define("LIST_MENU_2", "autor:");
 define("LIST_MENU_3", "zapnuté");
@@ -60,6 +61,3 @@ define("LIST_FORUM_6", "V:");
 define("LIST_LAN_1", "žiadne položky v");
 define("LIST_DOWNLOAD_1", "stiahnutia");
 define("LIST_DOWNLOAD_2", "žiadne stiahnutia");
-
-
-?>

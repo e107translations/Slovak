@@ -25,7 +25,5 @@ define("POLLAN_41", "Táto anketa je určená len pre členov");
 define("POLLAN_42", "Táto anketa je určená len pre adminov");
 define("POLLAN_43", "Nemáte oprávnenie hlasovať v tejto ankete");
 define("POLLAN_50", "Aktívna od [x] do [y]");
+define("POLLAN_POST_POLL", "Odoslať anketu");
 define("LAN_FORUM_3029", "Ak si neželáte pridať k svojej téme anketu, nechajte tieto polia prázdne.");
-
-
-?>

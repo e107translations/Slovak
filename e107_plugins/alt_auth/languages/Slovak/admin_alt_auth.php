@@ -72,12 +72,12 @@ define("LAN_ALT_62", "Názov poľa");
 define("LAN_ALT_63", "Popis");
 define("LAN_ALT_64", "Typ");
 define("LAN_ALT_65", "Alternatívna autentifikácia");
-define("LAN_ALT_66", "Tento plugin umožňuje použiť alternatívne metódy autentifikácie (overenia)");
+define("LAN_ALT_66", "Tento plugin umožňuje alternatívne metódy overovania.");
 define("LAN_ALT_67", "Konfigurácia alternatívnej autentifikácie");
-define("LAN_ALT_68", "Služba alternatívnej autentifikácie je nastavená. Teraz potrebujete nakonfigurovať metódu, ktorú uprednostňujete.");
+define("LAN_ALT_68", "Služba alternatívneho overovania je nastavená. Teraz musíte nakonfigurovať metódu, ktorú uprednostňujete.");
 define("LAN_ALT_69", "");
 define("LAN_ALT_70", "Bez zmeny");
-define("LAN_ALT_71", "TRUE/FALSE");
+define("LAN_ALT_71", "ÁNO/NIE");
 define("LAN_ALT_72", "Veľké písmená");
 define("LAN_ALT_73", "Malé písmená");
 define("LAN_ALT_74", "Veľké na začiatku");
@@ -86,24 +86,28 @@ define("LAN_ALT_76", "Obmedzenie užívateľskej skupiny (číselná hodnota - n
 define("LAN_ALT_77", "Len užívatelia tejto skupiny (databázy nastavenej vyššie) majú povolený prístup");
 define("LAN_ALT_78", "Akcia pri nesprávnom hesle");
 define("LAN_ALT_79", "Ak v primárnej DB užívateľ existuje, ale zadal nesprávne heslo, ako by sa malo postupovať?");
+define("LAN_ALT_80", "Port:");
 define("IMPORTDB_LAN_2", "Čistý text");
-define("IMPORTDB_LAN_3", "Joomla salted");
-define("IMPORTDB_LAN_4", "Mambo salted");
+define("IMPORTDB_LAN_3", "Joomla so saltom");
+define("IMPORTDB_LAN_4", "Mambo so saltom");
 define("IMPORTDB_LAN_5", "SMF (SHA1)");
-define("IMPORTDB_LAN_6", "Generic SHA1");
-define("IMPORTDB_LAN_7", "MD5 (E107 original)");
-define("IMPORTDB_LAN_8", "E107 salted (option 2.0 on)");
-define("IMPORTDB_LAN_12", "PHPBB2/PHPBB3 salted");
-define("IMPORTDB_LAN_13", "WordPress salted");
-define("IMPORTDB_LAN_14", "Magento salted");
+define("IMPORTDB_LAN_6", "Všeobecný SHA1");
+define("IMPORTDB_LAN_7", "MD5 (pôvodné E107)");
+define("IMPORTDB_LAN_8", "E107 so saltom (voľba 2.0 zapnutá)");
+define("IMPORTDB_LAN_12", "PHPBB2/PHPBB3 so saltom");
+define("IMPORTDB_LAN_13", "WordPress so saltom");
+define("IMPORTDB_LAN_14", "Magento so saltom");
 define("LAN_ALT_FALLBACK", "Použiť sekundárnu autentifikáciu");
 define("LAN_ALT_FAIL", "Neúspešné prihlásenie");
 define("LAN_ALT_UPDATESET", "Aktualizovať nastavenia");
 define("LAN_ALT_UPDATED", "Nastavenia aktualizované");
-define("LAN_ALT_AUTH_HELP", "Toto sú nastavenia spoločné pre všetky overovacie metódy a určujú, ako sa bude postupovať.<br /><br /> Výber Rozšírených polí užívateľov určuje, čo sa <i>môže</i> pridať/aktualizovať, keď sa užívateľ prihlási - konkrétna overovacia metóda vyžaduje ďalšie nastavenia.");
-define("LAN_ALT_VALIDATE_HELP", "Nastavenia môžete skontrolovať v sekcii \'Test Database Access\' a pokúsiť sa overiť nejakého užívateľa - využíva presne rovnaký proces, ako keď sa pokúsi prihlásiť užívateľ a potvrdzuje správnosť vašich nastavení. <br />Ak ste nastavili kopírovanie niektorých parametrov, pri úspešnom prihlásení sa vypíšu aj tie.");
+define("LAN_ALT_AUTH_HELP", "Toto sú nastavenia spoločné pre všetky metódy overovania, ktoré určujú akcie, ktoré sa majú vykonať<br /><br />
+	Výber rozšírených polí užívateľa určuje, ktoré sa <i>môžu</i> pridať/aktualizovať pri prihlásení užívateľa - pre konkrétnu metódu overovania
+
+je potrebná ďalšia konfigurácia.");
+define("LAN_ALT_VALIDATE_HELP", "Nastavenia môžete skontrolovať v sekcii 'Test prístupu k databáze', kde sa pokúsite overiť užívateľa - použije sa presne
+	rovnaký postup ako pri prihlásení užívateľa a potvrdí sa, či sú nastavenia správne.<br />
+
+	Ak ste nakonfigurovali niektoré parametre, ktoré sa majú pri úspešnom prihlásení skopírovať do tabuľky užívateľov, zobrazia sa tiež.");
 define("LAN_ALT_COPY_HELP", "Môžete vybrať polia, ktoré sa skopírujú zo vzdialenej databázy zadaním zodpovedajúcich názvov.<br /><br />");
-define("LAN_ALT_CONVERSION_HELP", "Pre niektoré polia sa na pravej strane zobrazuje rozbaľovací zoznam s možnou úpravou načítaných polí zo vzdialenej databázy; ak je zvolené \'bez zmeny\ skopíruje sa získaná hodnota. Možné úpravy sú: <br /> <b>TRUE/FALSE</b> - slová  \'TRUE\' a \'FALSE\' a zodpovedajúce ekvivalenty malými písmenami sa konvertujú na logické 1 a 0. <br /> <b>Veľké písmená</b> - Všetky písmená sa zmenia na veľké písmená<br /> <b>Malé písmená</b> - Všetky písmená sa zmenia na malé písmená<b>Veľké na začiatku</b>Prvé písmeno na začiatku sa zmení na veľké<b>Prvé písmeno veľké</b> - Prvé písmeno každého slova sa zmení na veľké<br /> <br /> <br />");
-
-
-?>
+define("LAN_ALT_CONVERSION_HELP", "Pre niektoré polia sa na pravej strane zobrazuje rozbaľovací zoznam s možnou úpravou načítaných polí zo vzdialenej databázy; ak je zvolené 'bez zmeny', skopíruje sa získaná hodnota. Možné úpravy sú: <br /> <b>TRUE/FALSE</b> - slová  'TRUE' a 'FALSE' a zodpovedajúce ekvivalenty malými písmenami sa konvertujú na logické 1 a 0. <br /> <b>Veľké písmená</b> - Všetky písmená sa zmenia na veľké písmená<br /> <b>Malé písmená</b> - Všetky písmená sa zmenia na malé písmená<br /> <b>Veľké na začiatku</b>Prvé písmeno na začiatku sa zmení na veľké<br /> <b>Prvé písmeno veľké</b> - Prvé písmeno každého slova sa zmení na veľké<br /> <br /> <br />");

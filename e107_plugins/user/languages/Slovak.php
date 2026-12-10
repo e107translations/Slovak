@@ -21,6 +21,3 @@ define("LAN_UMENU_THEME_6", "Vzhľady, ktoré si môžu užívatelia zvoliť");
 define("LAN_UMENU_THEME_7", "Skupina používateľov, ktorá môže zvoliť vlastný vzhľad webu");
 define("LAN_UMENU_THEME_8", "Povolené témy:");
 define("LAN_UMENU_THEME_9", "Trieda, ktorá môže vyberať témy:");
-
-
-?>

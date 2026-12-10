@@ -19,7 +19,4 @@ define("CM_L7", "Zobraziť originálny nadpis novinky v menu?");
 define("CM_L8", "Konfigurácia menu komentárov noviniek");
 define("CM_L11", "zapnuté");
 define("CM_L12", "Re:");
-define("CM_L13", "Zaslané od");
-
-
-?>
+define("CM_L13", "Zaslal");

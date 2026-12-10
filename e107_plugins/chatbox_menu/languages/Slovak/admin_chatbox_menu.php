@@ -26,6 +26,3 @@ define("CHBLAN_36", "Možnosti zobrazenia Chatboxu");
 define("CHBLAN_37", "Klasický chatbox");
 define("CHBLAN_38", "Použiť javascript, aby sa príspevky aktualizovali dynamicky (AJAX)");
 define("CHBLAN_42", "Zobraziť v užív.profile počet príspevkov");
-
-
-?>

@@ -9,16 +9,15 @@
 |        $Author: Jimako $
 +---------------------------------------------------------------+
 */
-define("LAN_AL_PM_ADM_01", "PM: Default prefs used");
-define("LAN_AL_PM_ADM_02", "PM: Prefs updated");
-define("LAN_AL_PM_ADM_03", "PM: DB Maintenance complete");
-define("LAN_AL_PM_ADM_04", "PM: DB Maintenance started");
-define("LAN_AL_PM_ADM_05", "PM: Limit added");
-define("LAN_AL_PM_ADM_06", "PM: Limit updated");
-define("LAN_AL_PM_ADM_07", "PM: Limit deleted");
-define("LAN_AL_PM_ADM_08", "PM: Error creating limit data");
-define("LAN_AL_PM_ADM_09", "PM: Error updating limit data");
-define("LAN_AL_PM_ADM_10", "PM: Error deleting limit data");
-
-
-?>
+define("LAN_AL_PM_ADM_01", "SS: Použité predvolené nastavenia");
+define("LAN_AL_PM_ADM_02", "SS: Nastavenia aktualizované");
+define("LAN_AL_PM_ADM_03", "SS: Údržba databázy dokončená");
+define("LAN_AL_PM_ADM_04", "SS: Údržba databázy spustená");
+define("LAN_AL_PM_ADM_05", "SS: Obmedzenie pridané");
+define("LAN_AL_PM_ADM_06", "SS: Obmedzenie aktualizované");
+define("LAN_AL_PM_ADM_07", "SS: Obmedzenie vymazané");
+define("LAN_AL_PM_ADM_08", "SS: Chyba pri vytváraní údajov obmedzenia");
+define("LAN_AL_PM_ADM_09", "SS: Chyba pri aktualizácii údajov obmedzenia");
+define("LAN_AL_PM_ADM_10", "SS: Chyba pri mazaní údajov obmedzenia");
+define("LAN_AL_PM_ADM_11", "SS: Uložené prílohy nebolo možné ochrániť pred priamym stiahnutím.");
+define("LAN_AL_PM_ADM_12", "SS: Príloha bola zamietnutá, pretože jej umiestnenie sa nepodarilo zabezpečiť proti priamemu stiahnutiu.");

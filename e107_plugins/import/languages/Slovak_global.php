@@ -9,8 +9,6 @@
 |        $Author: Jimako $
 +---------------------------------------------------------------+
 */
-define("LAN_PLUGIN_IMPORT_NAME", "Import into e107");
-define("LAN_PLUGIN_IMPORT_DESCRIPTION", "Import data from Wordpress, Joomla, Drupal, Blogpost, RSS and other formats.");
-
-
-?>
+define("LAN_PLUGIN_IMPORT_NAME", "Import do e107");
+define("LAN_PLUGIN_IMPORT_DESCRIPTION", "Import údajov z Wordpressu, Joomly, Drupalu, Blogpostu, RSS a ďalších formátov.");
+define("LAN_PLUGIN_IMPORT_PERMISSION", "Import obsahu a účtov vrátane administrátorov; dáva kontrolu nad webom");

@@ -4,11 +4,10 @@
 |        e107 website content management system Slovak Language File
 |        Released under the terms and conditions of the
 |        GNU General Public License (http://gnu.org).
-|        Last Modified: 2023/12/05 10:24:52 
-|            
+|        Last Modified: 2026/12/10
+|
 |        $URL: https://github.com/e107translations/Slovak/ $
-|        $Revision: 2.3.3 $
-|        $Author: Jimako $
+|        $Revision: 2.3.14 $
 +---------------------------------------------------------------+
 */
 define("LAN_DL_OPTIONS", "Nastavenia");
@@ -34,7 +33,7 @@ define("DOWLAN_11", "Kategória");
 define("DOWLAN_12", "Meno");
 define("DOWLAN_13", "Súbor");
 define("DOWLAN_15", "Autor");
-define("DOWLAN_16", "E-mail autora");
+define("DOWLAN_16", "Email autora");
 define("DOWLAN_17", "Web autora");
 define("DOWLAN_18", "Popis");
 define("DOWLAN_19", "Hlavný obrázok");
@@ -91,6 +90,8 @@ define("DOWLAN_128", "Zrkadlové servery");
 define("DOWLAN_129", "nechajte prázdne, ak sa nemajú použiť zrkadlové servery");
 define("DOWLAN_130", "Pridať ďalší zrkadlový server");
 define("DOWLAN_131", "Vybrať lokálny súbor");
+define("DOWLAN_LOCAL_PATH", "Alebo cesta v adresári stiahnutí");
+define("DOWLAN_LOCAL_PATH_NOT_FOUND", "V adresári stiahnutí nie je žiadny súbor s týmto názvom, preto sa nič neuložilo. Skontrolujte cestu voči adresáru stiahnutí a stiahnutie odošlite znova.");
 define("DOWLAN_132", "Zadajte, že sa má použiť zrkadlový server a potom určite adresu pre stiahnutia a veľkosť súboru");
 define("DOWLAN_133", "Zrkadlový server aktualizovaný");
 define("DOWLAN_134", "Zrkadlový server uložený do databázy");
@@ -158,12 +159,12 @@ define("DOWLAN_HELP_8", "Pomocník pre zoznam nahratí");
 define("DOWLAN_HELP_9", "Pomocník pre typy nahratí");
 define("DOWLAN_HELP_10", "Pomocník pre možnosti nahratí");
 define("DOWLAN_HELP_11", "Kliknutím na tlačidlo 'odstrániť' odstránite správu.[br][br]Kliknutím na tlačidlo 'zobraziť' spravujete sťahovanie.[br][br]Ak chcete byť informovaní o všetkých nových správach, pozrite sa do [nastavenia upozornenia].");
-define("LAN_DL_SECURITY_DESCRIPTION", "Pri sťahovaní môžete využívať funkcie ochrany URL na strane servera, aby ste zabránili hotlinking a/alebo vynútili vypršanie platnosti odkazu. " . " Táto časť by mala byť nakonfigurovaná pred konfiguráciou servera sťahovania, aby sa znížila možnosť narušenia sťahovania.");
+define("LAN_DL_SECURITY_DESCRIPTION", "Pri sťahovaní môžete využívať funkcie ochrany URL na strane servera, aby ste zabránili hotlinking a/alebo vynútili vypršanie platnosti odkazu.  Táto časť by mala byť nakonfigurovaná pred konfiguráciou servera sťahovania, aby sa znížila možnosť narušenia sťahovania.");
 define("LAN_DL_SECURITY_MODE", "Režim ochrany URL");
 define("LAN_DL_SECURITY_MODE_NONE", "Žiadny (predvolené)");
 define("LAN_DL_SECURITY_MODE_NGINX_SECURELINKMD5", "NGINX secure_link_md5");
-define("LAN_DL_SECURITY_NGINX_SUPPORTED_VARIABLES_TOGGLE", "Click to toggle list of supported NGINX variables");
-define("LAN_DL_SECURITY_NGINX_SECURELINKMD5_EXPRESSION", "<a target='_blank' href='https://nginx.org/en/docs/http/ngx_http_secure_link_module.html#secure_link_md5'>NGINX secure_link_md5 expression</a>");
+define("LAN_DL_SECURITY_NGINX_SUPPORTED_VARIABLES_TOGGLE", "Kliknutím zobrazíte/skryjete zoznam podporovaných premenných NGINX");
+define("LAN_DL_SECURITY_NGINX_SECURELINKMD5_EXPRESSION", "<a target='_blank' href='https://nginx.org/en/docs/http/ngx_http_secure_link_module.html#secure_link_md5'>Výraz NGINX secure_link_md5</a>");
 define("LAN_DL_SECURITY_NGINX_SECURELINKMD5_EXPRESSION_HELP", "Rovnaký spôsob ako je nakonfigurovaný na serveri");
 define("LAN_DL_SECURITY_LINK_EXPIRY", "Doba platnosti v sekundách");
-define("LAN_DL_SECURITY_LINK_EXPIRY_HELP", "Počet sekúnd, počas ktorých má odkaz na stiahnutie trvať po vygenerovaní. " . " Účinné len vtedy, ak výraz podporuje čas vypršania platnosti. " . "Predvolené nastavenie je veľmi dlhý čas, ak je toto pole ponechané prázdne.");
+define("LAN_DL_SECURITY_LINK_EXPIRY_HELP", "Počet sekúnd, počas ktorých má odkaz na stiahnutie trvať po vygenerovaní.  Účinné len vtedy, ak výraz podporuje čas vypršania platnosti. Predvolené nastavenie je veľmi dlhý čas, ak je toto pole ponechané prázdne.");

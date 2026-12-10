@@ -46,7 +46,7 @@ define("LAN_PM_34", "Žiadne správy");
 define("LAN_PM_35", "Poslať novú správu");
 define("LAN_PM_36", "celkom");
 define("LAN_PM_37", "neprečítané");
-define("LAN_PM_38", "SS odoslaná do užívatelskej skupiny");
+define("LAN_PM_38", "SS odoslaná do užívateľskej skupiny");
 define("LAN_PM_39", "Zlyhalo odoslanie SS");
 define("LAN_PM_40", "SS odoslaná užívateľovi");
 define("LAN_PM_41", "Zlyhalo odoslanie do vášho priečinku odoslanej pošty");
@@ -94,4 +94,5 @@ define("LAN_PM_112", "Užívateľ(lia)");
 define("LAN_PM_113", "Prečítať správu");
 define("LAN_PM_114", "Nemáte oprávnenie odoslať správu tomuto užívateľovi.");
 define("LAN_PM_115", "Užívateľ nenájdený");
- 
+define("LAN_PM_116", "Prílohy nie je možné na tejto stránke uložiť ako súkromné – nebola priložená žiadna príloha. Informujte, prosím, správcu stránky.");
+define("LAN_PM_REFUSED_TOKEN_MISSING", "Nič nebolo zmenené, pretože odkaz neobsahoval bezpečnostný token. Použite tlačidlá na stránkach súkromných správ, nie záložku v prehliadači alebo odkaz na inom webe.");

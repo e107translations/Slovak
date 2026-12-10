@@ -11,5 +11,5 @@
 |        $Author: Jimako $
 +---------------------------------------------------------------+
 */
-define("LAN_PLUGIN_TAGCLOUD_NAME", "Tag Cloud");
+define("LAN_PLUGIN_TAGCLOUD_NAME", "Oblak štítkov");
 define("LAN_PLUGIN_TAGCLOUD_DESCRIPTION", "Jednoduché Tagcloud menu pre e107 web");

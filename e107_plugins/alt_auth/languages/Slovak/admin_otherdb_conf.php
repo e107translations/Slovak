@@ -21,9 +21,8 @@ define("OTHERDB_LAN_9", "Metóda hesla:");
 define("OTHERDB_LAN_10", "Nastavenie overenia inej db");
 define("OTHERDB_LAN_12", "Pole: Salt Heslo");
 define("OTHERDB_LAN_13", "(Nechajte prázdne, ak sa nepoužíva)");
-define("OTHERDB_LAN_14", "Pole E-mailová adresa:");
-define("OTHERDB_LAN_15", "MySQL - generic database");
+define("OTHERDB_LAN_14", "Pole Emailová adresa:");
+define("OTHERDB_LAN_15", "MySQL - všeobecná databáza");
+define("SHOW_COPY_HELP", TRUE);
+define("SHOW_CONVERSION_HELP", TRUE);
 define("LAN_AUTHENTICATE_HELP", "Táto metóda overenia sa používa na overenie voči inej ako e107 databáze. Heslo musí byť uložené v niektorom z podporovaných formátov.");
-
-
-?>

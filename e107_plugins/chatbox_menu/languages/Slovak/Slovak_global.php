@@ -22,6 +22,4 @@ define("NT_LAN_CB_2", "Správa poslaná");
 define("NT_LAN_CB_3", "Zaslal");
 define("NT_LAN_CB_5", "Správa");
 define("NT_LAN_CB_6", "Príspevok chatboxu odoslaný");
-
-
-?>
+define("LAN_PLUGIN_CHATBOX_MENU_PERMISSION", "Nastavenia a moderátori chatboxu a čistenie jeho príspevkov");

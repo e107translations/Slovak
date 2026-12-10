@@ -9,9 +9,5 @@
 |        $Author: admin $
 +---------------------------------------------------------------+
 */
-
 define("LAN_PLUGIN_USER_NAME", "Užívateľ");
 define("LAN_PLUGIN_USER_DESC", "Téma užívateľa a jazyk menu");
-
-
-?>

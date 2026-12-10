@@ -20,6 +20,3 @@ define("COUNTER_L5", "návštevníci");
 define("COUNTER_L6", "Server...");
 define("COUNTER_L7", "Počítadlo");
 define("COUNTER_L8", "Správa pre admina: <b>Štatistika prístupov je vypnutá.</b><br />Na jej aktiváciu musíte nainštalovať plugin Štatistika prístupov  v<a href='".e_ADMIN."plugin.php'>správcovi doplnkov</a>, potom ho aktivovať z<a href='".e_PLUGIN."log/admin_config.php'>konfiguračnej obrazovky</a>.");
-
-
-?>

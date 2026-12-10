@@ -12,6 +12,3 @@
 define("FOR_SCH_LAN_2", "Vybrať fórum");
 define("FOR_SCH_LAN_4", "Celý príspevok");
 define("FOR_SCH_LAN_5", "Ako časť vlákna");
-
-
-?>

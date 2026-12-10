@@ -9,12 +9,9 @@
 |        $Author: Jimako $
 +---------------------------------------------------------------+
 */
-define("LAN_AL_LINKWD_00", "Linkword-related message");
-define("LAN_AL_LINKWD_01", "Linkword Added");
-define("LAN_AL_LINKWD_02", "Linkword Edited");
-define("LAN_AL_LINKWD_03", "Linkword deleted");
-define("LAN_AL_LINKWD_04", "Linkword options updated");
-define("LAN_AL_LINKWD_05", "Linkwords version update");
-
-
-?>
+define("LAN_AL_LINKWD_00", "Správa súvisiaca so slovnými odkazmi");
+define("LAN_AL_LINKWD_01", "Slovný odkaz pridaný");
+define("LAN_AL_LINKWD_02", "Slovný odkaz upravený");
+define("LAN_AL_LINKWD_03", "Slovný odkaz zmazaný");
+define("LAN_AL_LINKWD_04", "Možnosti slovných odkazov aktualizované");
+define("LAN_AL_LINKWD_05", "Aktualizácia verzie slovných odkazov");

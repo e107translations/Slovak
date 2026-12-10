@@ -13,6 +13,3 @@ define("LAN_PLUGIN_RSS_NAME", "Informačný kanál");
 define("LAN_PLUGIN_RSS_DESCRIPTION", "Informačné kanály z našej stránky.");
 define("LAN_PLUGIN_RSS_SUBSCRIBE", "Prihláste sa");
 define("LAN_PLUGIN_RSS_SUBSCRIBE_TO", "Prihláste sa k [x]");
-
-
-?>

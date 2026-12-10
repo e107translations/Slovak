@@ -41,5 +41,5 @@ define("GSLAN_38", "Pre viac informácií o protokole Google mapy stránok, cho�
 define("GSLAN_39", "V mape stránok nie sú žiadne linky - naimportovať linky stránok?");
 define("GSLAN_50", "Verejne viditeľné");
 define("GSLAN_51", "Automaticky vygenerované z [x]");
-define("GSLAN_52", "Once you have some entries, go to [URL] and enter one of the following URLs in the Sitemaps section.[SITEMAP_URLS] (If any of these urls look incorrect to you, please make sure your site url is correct in [preferences].)");
+define("GSLAN_52", "Keď už máte nejaké záznamy, prejdite na [URL] a v sekcii Sitemaps zadajte jednu z nasledujúcich URL adries.[SITEMAP_URLS]  (Ak niektorá z týchto URL adries nevyzerá správne, uistite sa, že máte v [predvoľbách] správne zadanú URL adresu webu.)");
 define("GSLAN_53", "Pokyny");

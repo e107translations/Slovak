@@ -12,7 +12,6 @@
 |       $Author: Jimako $
 +---------------------------------------------------------------+
 */
-
 define("NFLAN_29", "Dostupné importy RSS noviniek");
 define("NFLAN_31", "Naspäť do zoznamu RSS noviniek");
 define("NFLAN_33", "Dátum vydania:");

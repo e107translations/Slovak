@@ -14,6 +14,4 @@ define("LAN_PLUGIN_FAQS_DESCRIPTION", "Jednoduchý plugin na pridanie najčastej
 define("LAN_PLUGIN_FAQS_FUNCTIONNAME", "FAQ kategórie");
 define("LAN_PLUGIN_FAQS_FRONT_NAME", "FAQ (Najčastejšie kladené otázky)");
 define("LAN_PLUGIN_FAQS_SEARCH", "Vyhľadávať vo FAQ");
-
-
-?>
+define("LAN_FAQS_ASK_A_QUESTION", "Položiť otázku");

@@ -4,13 +4,10 @@
 |        e107 website content management system Slovak Language File
 |        Released under the terms and conditions of the
 |        GNU General Public License (http://gnu.org).
-|        Last Modified: 2015/12/09 18:48:23
+|        Last Modified: 2026/12/10
 |
-|        $Author: Jimako $
+|        $URL: https://github.com/e107translations/Slovak/ $
+|        $Revision: 2.3.14 $
 +---------------------------------------------------------------+
 */
-define("LAN_PLUGIN_TRACKBACK_NAME", "Spätné sledovanie");
-define("LAN_PLUGIN_TRACKBACK_DESCRIPTION", "Tento plugin vám umožnuje nastavit sledovanie vo vašich novinkách.");
-
-
-?>
+// No language strings: the English file for e107 2.3.14 defines none.

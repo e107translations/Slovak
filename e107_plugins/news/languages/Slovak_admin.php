@@ -9,7 +9,6 @@
 |        $Author: admin $
 +---------------------------------------------------------------+
 */
-
 define("LAN_NEWS_ADMIN_00", "Najnovšie články");
 define("LAN_NEWS_ADMIN_01", "Zvýraznené články");
 define("LAN_NEWS_ADMIN_02", "Priradené články");
@@ -22,6 +21,3 @@ define("LAN_NEWS_ADMIN_08", "Zobraziť link na archív");
 define("LAN_NEWS_ADMIN_09", "Limity");
 define("LAN_NEWS_ADMIN_10", "Počet zvýraznených článkov");
 define("LAN_NEWS_ADMIN_11", "Priradené články sú tie, ktoré majú ako template 'News Carousel'");
-
-
-?>

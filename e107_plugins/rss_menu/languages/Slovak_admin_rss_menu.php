@@ -38,7 +38,7 @@ define("RSS_PLUGIN_LAN_11", "Informačný kanál kategórie stiahnutí:");
 define("RSS_LAN_ADMINMENU_1", "Možnosti RSS");
 define("RSS_LAN_ADMINMENU_2", "Výpis");
 define("RSS_LAN_ADMINMENU_4", "Importovať");
-define("RSS_LAN_ERROR_1", "Toto nie je platný informačný kanál.[br][br][Späť na zoznam informačných kanálov]");
+define("RSS_LAN_ERROR_1", "Toto nie je platný informačný kanál. [Späť na zoznam informačných kanálov]");
 define("RSS_LAN_ERROR_2", "Váš e107_config.php súbor alebo vaše jazykové súbory obsahujú medzery alebo ï»¿﻿ znaky pred <? znakmi. Musíte to odstrániť s textovým editorom bez utf8, ak si želáte mať platnú RSS dodávku.");
 define("RSS_LAN_ERROR_3", "Zatiaľ nie sú žiadne informačné kanále. [br]Použite možnosť importovania RSS kanálov alebo vytvorte RSS kanál manuálne.");
 define("RSS_LAN_ERROR_4", "Nie sú dostupné žiadne informačné kanále");
@@ -46,17 +46,10 @@ define("RSS_LAN_ERROR_5", "Táto rss položka neexistuje");
 define("RSS_LAN_ERROR_6", "K importovaniu nie sú k dispozícii žiadne informačné kanále");
 define("RSS_LAN_ERROR_7", "Niektoré požadované polia chýbajú.");
 define("RSS_LAN_ADMIN_1", "Existujúce informačné kanále");
-define("RSS_LAN_ADMIN_2", "ID");
-define("RSS_LAN_ADMIN_3", "Cesta");
-define("RSS_LAN_ADMIN_5", "Url");
-define("RSS_LAN_ADMIN_6", "Text");
-define("RSS_LAN_ADMIN_7", "Obmedzenie");
-define("RSS_LAN_ADMIN_8", "Viditeľnosť");
 define("RSS_LAN_ADMIN_10", "informačný kanál vytvára položku");
 define("RSS_LAN_ADMIN_11", "informačný kanál importuje kanále");
 define("RSS_LAN_ADMIN_12", "Id témy");
 define("RSS_LAN_ADMIN_13", "Začleniť položky Ostatné novinky do kanála Novinky?");
-define("RSS_LAN_ADMIN_14", "Aktivovať");
 define("RSS_LAN_ADMIN_15", "Zaškrtnite linky, ktoré chcete naimportovať...");
 define("RSS_LAN_ADMIN_16", "Importovať?");
 define("RSS_LAN_ADMIN_17", "Importovať označené linky?");
@@ -67,13 +60,8 @@ define("RSS_LAN_ADMIN_22", "aktívne a neviditeľné v zozname informačných ka
 define("RSS_LAN_ADMIN_23", "Neaktívne");
 define("RSS_LAN_ADMIN_26", "všetko označiť");
 define("RSS_LAN_ADMIN_27", "všetko odznačiť");
-define("RSS_LAN_ADMIN_28", "Nič sa nezmenilo - neuložilo");
 define("RSS_LAN_ADMIN_31", "Limit pre RSS položky aktualizovaný");
-define("RSS_LAN_ADMIN_32", "");
 define("RSS_LAN_ADMIN_33", "Zobraziť obrázok v kanále Novinky");
 define("RSS_LAN_0", "RSS");
 define("RSS_LAN_2", "@nospam.com");
 define("RSS_LAN_3", "noauthor@nospam.com");
-
-
-?>

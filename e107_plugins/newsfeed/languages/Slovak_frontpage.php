@@ -11,6 +11,3 @@
 */
 define("NWSF_FP_1", "Importované RSS noviniek");
 define("NWSF_FP_2", "hlavná stránka");
-
-
-?>

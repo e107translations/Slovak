@@ -4,11 +4,10 @@
 |        e107 website content management system Slovak Language File
 |        Released under the terms and conditions of the
 |        GNU General Public License (http://gnu.org).
-|        Last Modified: 2023/12/05 10:24:52 
-|            
+|        Last Modified: 2026/12/10
+|
 |        $URL: https://github.com/e107translations/Slovak/ $
-|        $Revision: 2.3.3 $
-|        $Author: Jimako $
+|        $Revision: 2.3.14 $
 +---------------------------------------------------------------+
 */
 define("LAN_dl_1", "(Obmedzený)");
@@ -21,7 +20,7 @@ define("LAN_dl_13", "Nehodnotené");
 define("LAN_dl_14", "Ohodnotiť tento súbor");
 define("LAN_dl_16", "sťahovanie/a z");
 define("LAN_dl_29", "Stiah.");
-define("LAN_dl_30", "E-mail autora");
+define("LAN_dl_30", "Email autora");
 define("LAN_dl_31", "Web autora");
 define("LAN_dl_36", "Nové súbory na stiahnutie");
 define("LAN_dl_40", "Náhľad");
@@ -30,7 +29,7 @@ define("LAN_dl_44", "hlasy");
 define("LAN_dl_45", "Ohlásiť nefunkčné sťahovanie");
 define("LAN_dl_46", "Stiahnuť súbor");
 define("LAN_dl_47", "Správa bola nahlásená");
-define("LAN_dl_48", "Nefunkčný súbor bol nahlásený administrátorom.<br />Ďakujeme.");
+define("LAN_dl_48", "Nefunkčný súbor bol nahlásený administrátorom. Ďakujeme.");
 define("LAN_dl_49", "Vrátiť sa na sťahovanie");
 define("LAN_dl_53", "Zobraziť súbor na stiahnutie");
 define("LAN_dl_54", "Administrátor bude upovedomený o tomto sťahovaní, ak to považujete za nutné, zanechajte správu.");

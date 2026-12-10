@@ -9,6 +9,7 @@
 |        $Author: Jimako $
 +---------------------------------------------------------------+
 */
+if (!defined("PAGE_NAME")) { define("PAGE_NAME", "Prehľad aktualít"); }
 define("LIST_PLUGIN_3", "Konfigurácia hlavného menu");
 define("LIST_PLUGIN_4", "Doplnok Prehľad aktualít je pripravený k použitiu");
 define("LIST_PLUGIN_6", "Tento doplnok nie je nainštalovaný");
@@ -98,6 +99,3 @@ define("LIST_ADMIN_LAN_37", "Zobraziť zoznam s výberom koľko dní zobrazovať
 define("LIST_ADMIN_LAN_39", "otvoriť, ak existujú záznamy");
 define("LIST_ADMIN_LAN_40", "mali by byť sekcie, ktoré obsahujú záznamy, defaultne otvorené");
 define("LAN_AL_LISTNEW_01", "Nastavenia Prehľad aktualít aktualizované");
-
-
-?>

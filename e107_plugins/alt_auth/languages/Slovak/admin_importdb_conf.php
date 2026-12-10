@@ -11,8 +11,8 @@
 */
 define("IMPORTDB_LAN_9", "Metóda hesla:");
 define("IMPORTDB_LAN_10", "Nastavte typ hesla importovanej databázy");
-define("IMPORTDB_LAN_11", "Táto možnosť sa používa, keď importujete do e107 iný systém založený na užívateľoch. Umožňuje prijať heslá zakódované vo vybranom neštandardnom formáte. Každé heslo sa konvertuje do formátu pre e107, keď sa užívateľ prihlási.");
+define("IMPORTDB_LAN_11", "Táto možnosť sa používa, ak ste do E107 importovali užívateľov z iného systému.
+							Umožňuje prijímať heslá zakódované vo zvolenom neštandardnom formáte. 
+
+Heslo každého užívateľa sa pri jeho prihlásení skonvertuje do formátu E107.");
 define("LAN_AUTHENTICATE_HELP", "Táto metóda overenia sa používa  <i>len</i> keď importujete užívateľa do e107 a heslo má iný formát. Pôvodné heslo sa prečíta z lokálnej databázy a overí voči uloženému formátu originálneho systému. Ak overenie prejde, konvertuje sa na formát kompatibilný s e107 a uloží do databázy. Po čase obvykle môžete alt-auth plugin vypnúť, pretože aktívni užívatelia budú mať svoje heslá uložené v kompatibilnom formáte.");
-
-
-?>

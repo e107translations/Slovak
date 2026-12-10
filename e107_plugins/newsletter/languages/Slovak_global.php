@@ -11,6 +11,3 @@
 */
 define("LAN_PLUGIN_NEWSLETTER_NAME", "Newsletter");
 define("LAN_PLUGIN_NEWSLETTER_DESCRIPTION", "Poskytuje rýchly a ľahký spôsob ako nastaviť a odosielať newslettere.");
-
-
-?>

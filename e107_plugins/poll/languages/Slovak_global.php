@@ -11,6 +11,3 @@
 */
 define("LAN_PLUGIN_POLL_NAME", "Anketa");
 define("LAN_PLUGIN_POLL_DESCRIPTION", "Anketový plugin vám umožňuje definovať ankety v menu alebo príspevkoch vo fóre.");
-
-
-?>

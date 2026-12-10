@@ -13,5 +13,6 @@
 */
 define("LAN_PLUGIN_FEATUREBOX_NAME", "Feature Box");
 define("LAN_PLUGIN_FEATUREBOX_DESCRIPTION", "Zobrazí animovanú oblasť v hornej časti vašej stránky s novinkami a iným obsahom, ktorý chcete zobraziť.");
-define("LAN_PLUGIN_FEATUREBOX_BATCH", "Create Featurebox Item");
+define("LAN_PLUGIN_FEATUREBOX_BATCH", "Vytvoriť položku Featurebox");
 define("LAN_PLUGIN_FEATUREBOX_RSSFEED", "Toto je zdroj RSS pre záznamy vo featureboxe.");
+define("LAN_PLUGIN_FEATUREBOX_PERMISSION", "Featureboxy a ich kategórie vrátane vlastného JavaScriptu kategórie");

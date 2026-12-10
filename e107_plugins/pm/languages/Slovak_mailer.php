@@ -11,6 +11,10 @@
 |        $Author: Jimako $
 +---------------------------------------------------------------+
 */
+define("LAN_EC_PM_01", "");
+define("LAN_EC_PM_02", "");
+define("LAN_EC_PM_03", "");
 define("LAN_EC_PM_04", "SS Handler");
 define("LAN_EC_PM_05", "Spracováva veľké množstvo súkromných správ");
-define("LAN_EC_PM_06", "Spustiť spracovanie hromadnej SS pre [y]  príjemcov");
+define("LAN_EC_PM_06", "Spustiť spracovanie hromadnej SS pre [y] príjemcov");
+define("LAN_EC_PM_07", "");

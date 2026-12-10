@@ -10,8 +10,5 @@
 +---------------------------------------------------------------+
 */
 define("LAN_PLUGIN__BLANK_NAME", "Blank plugin");
-define("LAN_PLUGIN__BLANK_DIZ",  "Prázdny plugin,ktorý vám môže pomôcť v začiatkoch vývoja pluginov. Sem môžete pridať ďalšie podrobnosti popisu.");
+define("LAN_PLUGIN__BLANK_DIZ", "Prázdny plugin,ktorý vám môže pomôcť v začiatkoch vývoja pluginov. Sem môžete pridať ďalšie podrobnosti popisu.");
 define("LAN_PLUGIN__BLANK_LINK", "Prázdny odkaz");
-
-
-?>
