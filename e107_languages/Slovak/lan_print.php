@@ -9,7 +9,7 @@
 |        $Author: Jimako $
 +---------------------------------------------------------------+
 */
-if (!defined("PAGE_NAME")) { define("PAGE_NAME", "Printer Friendly"); }
+if (!defined("PAGE_NAME")) { define("PAGE_NAME", "Verzia na tlač"); }
 define("LAN_PRINT_303", "Tento článok je od");
 define("LAN_PRINT_307", "Vytlačiť stránku");
 define("LAN_PRINT_1", "verzia pre tlač");
