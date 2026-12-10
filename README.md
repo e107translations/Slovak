@@ -1,5 +1,7 @@
 ## e107 Systém na správu obsahu (CMS) - verzia 2
 
+Slovenský jazykový balík pre e107 2.3.14 (define formát). Pre e107 2.4 (array formát) pozri vetvu master.
+
 ### Čo je е107?
 е107 je systém na správu obsahu (CMS) napísaný v jazyku php a na uchovávanie dát používa obľúbenú open source MySQL.
 е107 je úplne zadarmo a voľne dostupný pre úpravy užívateľov a je pravidelne udržiavaný.
