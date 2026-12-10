@@ -15,6 +15,3 @@ define("US_LAN_3", "Všetci užívatelia");
 define("US_LAN_4", "Hľadať užívateľské meno");
 define("US_LAN_5", "Nájdení užívatelia");
 define("US_LAN_6", "Hľadať");
-
-
-?>

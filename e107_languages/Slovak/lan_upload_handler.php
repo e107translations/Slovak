@@ -27,6 +27,4 @@ define("LANUPLOAD_16", "Neznáma chyba");
 define("LANUPLOAD_17", "Neplatné meno pre uploadovaný súbor");
 define("LANUPLOAD_18", "Uploadovaný súbor prekračuje povolené limity.");
 define("LANUPLOAD_19", "Príliš veľa súborov uploadovaných - prebytok zmazaný.");
-
-
-?>
+define("LANUPLOAD_REFUSED_TOKEN_MISSING", "Nič nebolo nahraté, pretože požiadavka neobsahovala bezpečnostný token. Nahrávajte zo Správcu médií, nie pomocou záložky v prehliadači alebo odkazu na inom webe.");

@@ -23,6 +23,3 @@ define("LAN_5", "Posledná odpoveď");
 define("LAN_6", "Vlákna");
 define("LAN_7", "Najviac aktívne vlákna");
 define("LAN_8", "Top prispievatelia");
-
-
-?>

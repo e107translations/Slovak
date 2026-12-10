@@ -58,6 +58,3 @@ define("ARTICLE", "Článok");
 define("CONTENT", "Stránka obsahu");
 define("REVIEW", "Kontrola");
 define("OTHER", "Ďalšia stránka:");
-
-
-?>

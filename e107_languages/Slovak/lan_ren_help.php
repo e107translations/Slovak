@@ -33,17 +33,25 @@ define("LANHELP_19", "Väčšie");
 define("LANHELP_20", "Obrovské");
 define("LANHELP_21", "Kliknite pre otvorenie dialógu farieb ...");
 define("LANHELP_22", "Kliknite pre otvorene dialógu veľkostí ...");
-define("LANHELP_23", "Vložiť link:\n[link]http://mysite.com[/link] alebo [link=http://yoursite.com]Pozrieť moju stránku[/link]");
-define("LANHELP_24", "Tučný text:\n[b]Tento text bude tučný[/b]", "font-weight:bold; width: 20px");
-define("LANHELP_25", "Kurzíva:\n[i]Tento kuzr bude zobrazený kurzívou[/i]", "font-style:italic; width: 20px");
-define("LANHELP_26", "Podčiarknutý text:\n[u]Tento text bude podčiarknutý[/u]", "text-decoration: underline; width: 20px");
-define("LANHELP_27", "Vložiť obrázok:\n[img]mypicture.jpg[/img]");
-define("LANHELP_28", "Zarovnanie na stred:\n[center]Tento text bude zarovnaný na stred[/center]");
-define("LANHELP_29", "Zarovnanie doľava:\n[left]Tento text bude zarovnaný doľava[/left]");
-define("LANHELP_30", "Zarovnanie doprava:\n[right]Tento text bude zarovnaný doprava[/right]");
+define("LANHELP_23", "Vložiť odkaz:
+[link]http://mojweb.sk[/link] alebo  [link=http://mojweb.sk]Navštívte môj web[/link]");
+define("LANHELP_24", "Tučný text:
+[b]Tento text bude tučný[/b]");
+define("LANHELP_25", "Kurzíva:
+[i]Tento text bude zobrazený kurzívou[/i]");
+define("LANHELP_26", "Podčiarknutý text:
+[u]Tento text bude podčiarknutý[/u]");
+define("LANHELP_27", "Vložiť obrázok:
+[img]mojobrazok.jpg[/img]");
+define("LANHELP_28", "Zarovnanie na stred:
+[center]Tento text bude zarovnaný na stred[/center]");
+define("LANHELP_29", "Zarovnanie doľava:
+[left]Tento text bude zarovnaný doľava[/left]");
+define("LANHELP_30", "Zarovnanie doprava:
+[right]Tento text bude zarovnaný doprava[/right]");
 define("LANHELP_31", "Citovaný text: [blockquote]Tento text bude citovaný (orámovaný)[/blockquote]");
 define("LANHELP_32", "Code - predformátovaný text: [code]\$foo = bah;[/code]");
-define("LANHELP_33", "HTML - odstraňuje ukončenia riadkov z textu: [html]<table><tr><td> atď[/html]");
+define("LANHELP_33", "HTML - odstraňuje ukončenia riadkov z textu: [html]&lt;table&gt;&lt;tr&gt;&lt;td&gt; atď[/html]");
 define("LANHELP_34", "[newpage] alebo [newpage=title] Vloží novú stránku, rozdeluje článok na viac stránok");
 define("LANHELP_35", "URL prepojenia");
 define("LANHELP_36", "Nezoradené: [list]line1*line2*line3[/list] Zoradené: [list=type]line1*line2*line3[/list]");
@@ -57,18 +65,19 @@ define("LANHELP_43", "Vyberte súbor na stiahnutie...");
 define("LANHELP_44", "Kliknite pre otvorenie/zatvorenie okna s emotikonami ...");
 define("LANHELP_45", "Vložte obrázok zo Správcu médii");
 define("LANHELP_46", "* Tu sa nenašli žiadne súbory:");
-define("LANHELP_47", "Vložte flash: [flash=šírka,výška]http://www.priklad.sk/subor.swf[/flash]");
+define("LANHELP_47", "Vložiť flash: [flash=šírka,výška]http://www.priklad.sk/subor.swf[/flash]");
 define("LANHELP_48", "Vložte YouTube video: [youtube=tiny | small | medium | big | huge | width,height]6kYjxJmk0wc[/youtube]");
 define("LANHELP_49", "Odsek: [p=class name]Text odseku[/p]");
 define("LANHELP_50", "Nadpis: pre H2 [h]Heading text[/h] alebo [h=2]Heading text[/h]");
 define("LANHELP_51", "Vypne HTML new lines pre vložený text: [nobr]text[/nobr]");
 define("LANHELP_52", "Nový riadok (HTML): [br]");
-define("LANHELP_53", "Zarovnanie justify:\n[justify]Tento text bude zarovnaný na obe strany[/justify]");
+define("LANHELP_53", "Zarovnanie do bloku:
+[justify]Tento text bude zarovnaný do bloku[/justify]");
 define("LANHELP_54", "HTML blok (div tag): [block]Váš obsah[/block]");
 define("LANHELP_55", "Formát");
 define("LANHELP_56", "Vložiť tabuľku");
 define("LANHELP_57", "Hlavička");
-define("LANHELP_58", "Block");
+define("LANHELP_58", "Blok");
 define("LANHELP_59", "Citát");
 define("LANHELP_60", "Blok kódu");
 define("LANHELP_61", "Inline kód");

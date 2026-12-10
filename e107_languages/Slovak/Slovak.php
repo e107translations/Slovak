@@ -11,10 +11,12 @@
 |        $Author: Jimako $
 +---------------------------------------------------------------+
 */
+
 setlocale(LC_ALL,  'sk_SK.UTF-8', 'sk_SK.utf8', 'sk_sk.utf8', 'sk');
+
 define("CORE_LC", "sk");
 define("CORE_LC2", "sk");
-define("CORE_LAN1", "Chyba : Nedá sa nájsť nastavená téma. \\n\\n Buď zmeňte vami používanú tému v nastaveniach alebo nahrajte na server súbory s aktuálnou témou.");
+define("CORE_LAN1", "Chyba : Nedá sa nájsť nastavená téma. \\n\\n Buď zmeňte vami používanú tému v predvoľbách alebo nahrajte na server súbory s aktuálnou témou.");
 define("CORE_LAN4", "Zo svojho servera zmažte súbor install.php.");
 define("CORE_LAN5", "Ak to neurobíte, hrozí vašej stránke potencionálne riziko!");
 define("CORE_LAN6", "Na týchto stránkach bola aktivovaná ochrana voči zahlteniu. Pokiaľ budete pokračovať v zahlcovaní servera, zakážeme vám prístup úplne.");
@@ -33,7 +35,7 @@ define("CORE_LAN18", "Obrázok:");
 define("CORE_LAN_B", "B");
 define("CORE_LAN_KB", "kB");
 define("CORE_LAN_MB", "MB");
-define("CORE_LAN_GB", "sk");
+define("CORE_LAN_GB", "GB");
 define("CORE_LAN_TB", "TB");
 define("EMESSLAN_TITLE_INFO", "Systémové informácie");
 define("EMESSLAN_TITLE_ERROR", "Chyba");
@@ -92,6 +94,8 @@ define("LAN_NEXT", "Ďalej");
 define("LAN_PREVIOUS", "Späť");
 define("LAN_LOGIN", "Prihlásiť");
 define("LAN_LOGOUT", "Odhlásiť");
+define("LAN_LOGOUT_CONFIRM_QUESTION", "Naozaj sa chcete odhlásiť?");
+define("LAN_LOGOUT_REFUSED_TOKEN_MISSING", "Neboli ste odhlásený, pretože odkaz neobsahoval bezpečnostný token. Použite odkaz na odhlásenie v menu tohto webu, nie záložku v prehliadači alebo odkaz z iného webu.");
 define("LAN_VERIFY", "Overiť");
 define("LAN_SETTINGS", "Nastavenia");
 define("LAN_PASSWORD", "Heslo");
@@ -100,7 +104,8 @@ define("LAN_TYPE", "Typ");
 define("LAN_SCREENSHOT", "Náhľad");
 define("LAN_FILE", "Súbor");
 define("LAN_YOUTUBE_VIDEO", "Youtube video");
-define("LAN_YOUTUBE_PLAYLIST", "Youtube Playlist");
+define("LAN_YOUTUBE_PLAYLIST", "Playlist z YouTube");
+define("LAN_SANITISED", "Vyčistené");
 define("LAN_FILETYPES", "Typy súborov");
 define("LAN_FILE_NOT_FOUND", "Súbor nenájdený");
 define("LAN_FILES", "Súbory");
@@ -136,4 +141,6 @@ define("LAN_REQUIRED_BLANK", "Vynechané povinné polia");
 define("LAN_PLEASEWAIT", "Čakajte");
 define("LAN_CHOOSE_FILE", "Vyberte súbor");
 define("LAN_REQUIRED", "Povinné");
+define("LAN_UNSUBSCRIBE_SIGN_IN", "Tento odkaz na odhlásenie odberu už nie je možné použiť. Prihláste sa a spravujte svoje odbery vo [svojich nastaveniach].");
+define("LAN_LINK_SCRIPT_SCHEME_REFUSED", "Adresu, ktorá začína na javascript:, vbscript: alebo data:, môžu uložiť iba členovia triedy, ktorá môže vkladať &lt;script&gt; a podobné tagy.");
 define("LAN_DEVELOPERMODE_CHECK", "[b]Vývojársky režim je v súčasnosti povolený. Tento režim používajte len pri vývoji![/b] [br]Pri používaní webovej stránky v ostrej prevádzke vypnite vývojársky režim. Keď je povolený režim pre vývojárov, môžu sa verejnosti zobraziť citlivé informácie!");

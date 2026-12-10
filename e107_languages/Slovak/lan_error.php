@@ -11,22 +11,18 @@
 |        $Author: Jimako $
 +---------------------------------------------------------------+
 */
-define("PAGE_NAME", "Chyba");
+if (!defined("PAGE_NAME")) { define("PAGE_NAME", "Chyba"); }
 define("LAN_ERROR_TITLE", "Uff!");
 define("LAN_ERROR_1", "Chyba 401 - Prístup zamietnutý");
 define("LAN_ERROR_2", "URL, ktoré požadujete, vyžaduje správne užívateľské meno a heslo. Buď ste zadali nesprávne údaje alebo váš prehliadač túto funkcionalitu nepodporuje.");
 define("LAN_ERROR_3", "O tejto stránke informujte administrátora, ak si myslíte, že je to naša chyba.");
 define("LAN_ERROR_4", "Chyba 403 - Chyba autentifikácie");
 define("LAN_ERROR_5", "Nemáte oprávnenie na získanie tejto URL alebo linku, ktorý požadujete.");
-define("LAN_ERROR_6", "Informujte administrátora o zodpovedajúcej stránke, ak si myslíte, že sa táto chyba zobrazuje omylom.");
 define("LAN_ERROR_7", "Chyba 404 - Dokument nenájdený");
-define("LAN_ERROR_9", "Informujte administrátora o danej stránke, ak si myslíte, že sa táto chyba zobrazuje omylom.");
 define("LAN_ERROR_10", "Chyba 500 - Interná chyba servera");
 define("LAN_ERROR_11", "Server zaznamenal internú chybu alebo chybu v konfigurácií a vašu požiadavku bohužial nemohol spracovať.");
-define("LAN_ERROR_12", "Prosím, informujte administrátora o danej stráne, ak si myslíte, že sa chyba zobrazuje omylom.");
 define("LAN_ERROR_13", "Neznáma chyba");
 define("LAN_ERROR_14", "Na serveri sa vyskytla neznáma chyba");
-define("LAN_ERROR_15", "Prosím, informujte administrátora o danej stráne, ak si myslíte, že sa chyba zobrazuje omylom.");
 define("LAN_ERROR_16", "Váš neúspešný pokus o prihlásenie");
 define("LAN_ERROR_17", "bol zaznamenaný.");
 define("LAN_ERROR_18", "Očividne ste sem boli odkázaní z");
@@ -39,7 +35,7 @@ define("LAN_ERROR_24", " bol neúspešný.");
 define("LAN_ERROR_25", "[1]: Nie je možné načítať základné nastavenia z databázy - Základné nastavenia existujú, no nie je možné z nich vychádzať. Pokušam sa obnoviť základnú zálohu ...");
 define("LAN_ERROR_26", "[2]: Nie je možné načítať základné nastavenia z databázy - základné nastavenia neexistujú.");
 define("LAN_ERROR_27", "[3]: Základné nastavenia boli uložené - záloha bola aktivovaná.");
-define("LAN_ERROR_28", "[4]: Nenájdená záloha jadra. Skontrolujte, že vaša databáza má správny obsah.");
+define("LAN_ERROR_28", "[4]: Nenašla sa záloha jadra. Skontrolujte, či databáza obsahuje platné údaje.");
 define("LAN_ERROR_29", "[5]: Pole(ia) bolo ponechané prázdne. Znovu odošlite formulár s vyplnenými všetkými požadovanými poliami.");
 define("LAN_ERROR_30", "[6]: Nie je možné vytvoriť platné spojenie s mySQL. Skontrolujte si, prosím, či súbor e107_config.php obsahuje správne informácie.");
 define("LAN_ERROR_31", "[7]: mySQL beží, ale k databáze [x] sa nepodarilo pripojiť.<br />Skontrolujte, či existuje a či váš konfiguračný súbor obsahuje správne informácie.");

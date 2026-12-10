@@ -95,98 +95,28 @@ define("LAN_XUP_ERRM_08", "Pred testovaním prihlásenia/registrácie sa odhlás
 define("LAN_XUP_ERRM_10", "Test registrácie/prihlásenia s [x]");
 define("LAN_XUP_ERRM_11", "Prihlásený:");
 define("LAN_XUP_ERRM_12", "Test odhlásenia");
-
-
-// 	- [Berckoff] Used in validator_class for error handling, maybe moved to a more suitable place?
-if (!defined("USER_ERR_01"))
-{
-    define("USER_ERR_01", "Missing value");
-}
-if (!defined("USER_ERR_02"))
-{
-    define("USER_ERR_02", "Unexpected value");
-}
-if (!defined("USER_ERR_03"))
-{
-    define("USER_ERR_03", "Value contains invalid characters");
-}
-if (!defined("USER_ERR_04"))
-{
-    define("USER_ERR_04", "Value too short");
-}
-if (!defined("USER_ERR_05"))
-{
-    define("USER_ERR_05", "Value too long");
-}
-if (!defined("USER_ERR_06"))
-{
-    define("USER_ERR_06", "Duplicate value");
-}
-if (!defined("USER_ERR_07"))
-{
-    define("USER_ERR_07", "Value not allowed");
-}
-if (!defined("USER_ERR_08"))
-{
-    define("USER_ERR_08", "Entry disabled");
-}
-if (!defined("USER_ERR_09"))
-{
-    define("USER_ERR_09", "Invalid word");
-}
-if (!defined("USER_ERR_10"))
-{
-    define("USER_ERR_10", "Password fields different");
-}
-if (!defined("USER_ERR_11"))
-{
-    define("USER_ERR_11", "Banned email address");
-}
-if (!defined("USER_ERR_12"))
-{
-    define("USER_ERR_12", "Invalid format for email address");
-}
-if (!defined("USER_ERR_13"))
-{
-    define("USER_ERR_13", "Data error");
-}
-if (!defined("USER_ERR_14"))
-{
-    define("USER_ERR_14", "Banned user");
-}
-if (!defined("USER_ERR_15"))
-{
-    define("USER_ERR_15", "User name and display name cannot be different");
-}
-if (!defined("USER_ERR_16"))
-{
-    define("USER_ERR_16", "Software error");
-}
-if (!defined("USER_ERR_17"))
-{
-    define("USER_ERR_17", "Value too low");
-}
-if (!defined("USER_ERR_18"))
-{
-    define("USER_ERR_18", "Value too high");
-}
-if (!defined("USER_ERR_19"))
-{
-    define("USER_ERR_19", "General error");
-}
-if (!defined("USER_ERR_20"))
-{
-    define("USER_ERR_20", "Image too wide");
-}
-if (!defined("USER_ERR_21"))
-{
-    define("USER_ERR_21", "Image too high");
-}
-if (!defined("USER_ERR_22"))
-{
-    define("USER_ERR_22", "Unspecified error");
-}
-if (!defined("USER_ERR_23"))
-{
-    define("USER_ERR_23", "Disallowed value (exact match)");
-}
+define("LAN_XUP_REFUSED_TOKEN_MISSING", "Prihlásenie nebolo spustené, pretože odkaz neobsahoval bezpečnostný token. Spustite ho tlačidlom na prihlásenie na tomto webe, nie zo záložky v prehliadači alebo z odkazu na inom webe.");
+define("LAN_XUP_REFUSED_NOT_A_NAVIGATION", "Prihlásenie nebolo spustené, pretože oň na pozadí požiadal iný web namiesto toho, aby vás sem presmeroval. Spustite ho tlačidlom na prihlásenie na tomto webe.");
+if (!defined("USER_ERR_01")) { define("USER_ERR_01", "Chýbajúca hodnota"); }
+if (!defined("USER_ERR_02")) { define("USER_ERR_02", "Neočakávaná hodnota"); }
+if (!defined("USER_ERR_03")) { define("USER_ERR_03", "Hodnota obsahuje nepovolené znaky"); }
+if (!defined("USER_ERR_04")) { define("USER_ERR_04", "Hodnota je príliš krátka"); }
+if (!defined("USER_ERR_05")) { define("USER_ERR_05", "Hodnota je príliš dlhá"); }
+if (!defined("USER_ERR_06")) { define("USER_ERR_06", "Duplicitná hodnota"); }
+if (!defined("USER_ERR_07")) { define("USER_ERR_07", "Hodnota nie je povolená"); }
+if (!defined("USER_ERR_08")) { define("USER_ERR_08", "Zadanie je vypnuté"); }
+if (!defined("USER_ERR_09")) { define("USER_ERR_09", "Nepovolené slovo"); }
+if (!defined("USER_ERR_10")) { define("USER_ERR_10", "Heslá sa nezhodujú"); }
+if (!defined("USER_ERR_11")) { define("USER_ERR_11", "Zakázaná emailová adresa"); }
+if (!defined("USER_ERR_12")) { define("USER_ERR_12", "Neplatný formát emailovej adresy"); }
+if (!defined("USER_ERR_13")) { define("USER_ERR_13", "Chyba dát"); }
+if (!defined("USER_ERR_14")) { define("USER_ERR_14", "Zablokovaný užívateľ"); }
+if (!defined("USER_ERR_15")) { define("USER_ERR_15", "Prihlasovacie meno a zobrazované meno nemôžu byť rozdielne"); }
+if (!defined("USER_ERR_16")) { define("USER_ERR_16", "Softvérová chyba"); }
+if (!defined("USER_ERR_17")) { define("USER_ERR_17", "Hodnota je príliš nízka"); }
+if (!defined("USER_ERR_18")) { define("USER_ERR_18", "Hodnota je príliš vysoká"); }
+if (!defined("USER_ERR_19")) { define("USER_ERR_19", "Všeobecná chyba"); }
+if (!defined("USER_ERR_20")) { define("USER_ERR_20", "Obrázok je príliš široký"); }
+if (!defined("USER_ERR_21")) { define("USER_ERR_21", "Obrázok je príliš vysoký"); }
+if (!defined("USER_ERR_22")) { define("USER_ERR_22", "Nešpecifikovaná chyba"); }
+if (!defined("USER_ERR_23")) { define("USER_ERR_23", "Nepovolená hodnota (presná zhoda)"); }

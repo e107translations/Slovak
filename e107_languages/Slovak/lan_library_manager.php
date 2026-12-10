@@ -30,3 +30,4 @@ define("LAN_LIBRARY_MANAGER_29", "Knižnica cesta");
 define("LAN_LIBRARY_MANAGER_30", "CDN nastavenia");
 define("LAN_LIBRARY_MANAGER_31", "Použiť CDN pre knižnice jadra");
 define("LAN_LIBRARY_MANAGER_32", "CDN poskytovateľ");
+define("LAN_LIBRARY_MANAGER_FRONT_END", "Front-end: [x]");

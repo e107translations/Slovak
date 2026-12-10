@@ -24,6 +24,3 @@ define("NT_LAN_ML_1", "Hromadné odoslanie e-mailov dokončené");
 define("NT_LAN_NU_1", "Aktualizované");
 define("NT_LAN_ND_1", "Článok zmazaný");
 define("NT_LAN_ND_2", "Zmazaný článok s ID");
-
-
-?>

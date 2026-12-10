@@ -9,9 +9,6 @@
 |        $Author: Jimako $
 +---------------------------------------------------------------+
 */
-define("PAGE_NAME", "Stránka je dočasne uzavretá");
+if (!defined("PAGE_NAME")) { define("PAGE_NAME", "Stránka je dočasne uzavretá"); }
 define("LAN_SITEDOWN_00", "je dočasne uzavretá");
 define("LAN_SITEDOWN_01", "Kvôli nevyhnutnej údržbe sme dočasne uzatvorili stránku. Nemalo by to trvať dlho - vráťte sa čoskoro späť, za nepohodlie sa ospravedlňujeme.");
-
-
-?>

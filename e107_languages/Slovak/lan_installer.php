@@ -27,7 +27,7 @@ define("LANINS_014", "Oprávnenia prístupu k súborom");
 define("LANINS_015", "PHP verzia");
 define("LANINS_017", "OK");
 define("LANINS_018", "Uistite sa, že všetky súbory v zozname existujú a majú nastavené právo zápisu pre server.  Toto normálne vyžaduje nastaviť ich CHMOD na 777, ale záleží na prostredí. Pokiaľ máte problémy, kontaktujte administrátora svojho hostingu.");
-define("LANINS_019", "Verzia PHP na vašom serveri neumožňuje fungovanie e107. e107 vyžaduje minimálne  ".MIN_PHP_VERSION." , aby fungovala správne. Buď upgradujte PHP verziu alebo kvôli upgradu kontaktujte svoj hosting.");
+define("LANINS_019", "Verzia PHP na vašom serveri neumožňuje beh e107. e107 na správne fungovanie vyžaduje PHP verzie aspoň ".MIN_PHP_VERSION.". Aktualizujte verziu PHP alebo kvôli aktualizácii kontaktujte svoj hosting.");
 define("LANINS_021", "2");
 define("LANINS_022", "Detaily MySQL Servera");
 define("LANINS_023", "Sem zadajte nastavenia MySQL. Ak máte root oprávnenia, môžete vytvoriť novú databázu zaškrtnutím tohto boxu, ak nie, musíte najprv databázy vytvoriť alebo použiť už existujúcu. Ak máte k dispozícii len jednu databázu, využite iný prefux, aby tú istú databázu mohlo zdieľať viacej skriptov. Ak neviete nastaviť prístup k databáze, kontaktujte svoj hosting.");
@@ -37,10 +37,10 @@ define("LANINS_026", "MySQL heslo:");
 define("LANINS_027", "MySQL databáza:");
 define("LANINS_028", "Vytvoriť databázu?");
 define("LANINS_029", "Prefix tabuliek:");
-define("LANINS_030", "MySQL server, na ktorom chcete použiť e107. Môže tiež zahŕňať číslo portu, napr. 'hostname:port' alebo cestu k lokálnemu socketu napr. \":/path/to/socket\" pre localhost.");
+define("LANINS_030", "MySQL server, ktorý má e107 používať. Môže obsahovať aj číslo portu, napr. 'hostname:port', alebo cestu k lokálnemu socketu, napr. \":/path/to/socket\" pre localhost.");
 define("LANINS_031", "Užívateľské meno, ktoré má e107 použiť na pripojenie sa k MySQL serveru");
 define("LANINS_032", "Heslo pre užívateľa, ktorého ste práve zadali. Nesmie obsahovať jednoduché ani dvojité uvodzovky.");
-define("LANINS_033", "MySQL databáza, ktorú chcete použiť pre e107. Musí začínať písmenom. Ak má užívateľ práva na vytvorenie, môže zvoliť automatické vytvorenie databázy, ak ešte databáza neexistuje.");
+define("LANINS_033", "MySQL databáza, do ktorej sa má e107 nainštalovať, niekedy označovaná ako schéma. Ak má užívateľ oprávnenie vytvárať databázy, môžete zvoliť automatické vytvorenie databázy, ak ešte neexistuje.");
 define("LANINS_034", "Predpona, ktorú e107 použije pri vytváraní e107 tabuliek. Vhodné pri viacnásobných inštaláciách e107 v jednej databáze.");
 define("LANINS_036", "3");
 define("LANINS_037", "Overenie spojenia s MySQL");
@@ -61,11 +61,15 @@ define("LANINS_051", "Nainštalované");
 define("LANINS_052", "Nenainštalované");
 define("LANINS_055", "Potvrdenie inštalácie");
 define("LANINS_056", "6");
-define("LANINS_057", "e107 má teraz všetky informácie, ktoré potrebuje, aby dokončila inštaláciu. Kliknite prosím na Pokračovať, aby ste vytvorili databázové tabuľky a uložili svoje nastavenia.");
+define("LANINS_057", "e107 má teraz všetky informácie potrebné na dokončenie inštalácie.
+Kliknutím na tlačidlo vytvoríte databázové tabuľky a uložíte všetky nastavenia.");
 define("LANINS_058", "7");
 define("LANINS_060", "Nie je možné prečítať súbor sql. Uistite sa prosím, že súbor [b]core_sql.php[/b] v adresári  [b]/e107_core/sql[/b] existuje.");
 define("LANINS_061", "e107 nedokázala vytvoriť všetky požadované databázové tabuľky. Vyčistite databázu a opravte všetky problémy, než to skúsite znova.");
-define("LANINS_069", "e107 sa úspešne nainštalovala! Z bezpečnostných dôvodov by ste mali nastaviť práva na súbore [b]e107_config.php[/b] späť na 644. Tiež po tom, čo kliknite na tlačidlo nižšie, vymažte zo servera súbor install.php");
+define("LANINS_069", "e107 bol úspešne nainštalovaný!
+Z bezpečnostných dôvodov by ste teraz mali nastaviť oprávnenia súboru [b]e107_config.php[/b] späť na 644.
+
+Po kliknutí na tlačidlo nižšie tiež zmažte zo servera súbor install.php.");
 define("LANINS_070", "e107 nedokázala uložiť hlavný konfiguračný súbor na váš server. Uistite sa, že súbor  [b]e107_config.php[/b]  má správne oprávnenia.");
 define("LANINS_071", "Inštalácia dokončená");
 define("LANINS_072", "Užívateľské meno administrátora");
@@ -115,3 +119,7 @@ define("LANINS_144", "DÔLEŽITÉ: Skopírujte obsah súboru [b]e107.htaccess[/b
 define("LANINS_145", "e107 v2.x vyžaduje naištalované PHP [x] . Kontaktujte svoj hosting alebo si prečítajte informácie na [y] než budete pokračovať.");
 define("LANINS_146", "Skin pre administráciu");
 define("LANINS_147", "Administrácia");
+define("LANINS_148", "Údaje na pripojenie k MySQL nesmú obsahovať apostrofy (') ani bodkočiarky (;).");
+define("LANINS_149", "Prefix tabuliek môže obsahovať iba písmená, číslice a podčiarkovníky (_).");
+define("LANINS_150", "Verzia MySQL nainštalovaná na vašom serveri nespĺňa minimálnu požiadavku [x]. Aktualizujte prosím MySQL alebo kontaktujte svojho poskytovateľa hostingu.");
+define("LANINS_151", "Bezpečný generátor náhodných čísel");

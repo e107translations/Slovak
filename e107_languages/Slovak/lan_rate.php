@@ -26,6 +26,4 @@ define("RATELAN_FAIR", "Slušné");
 define("RATELAN_GOOD", "Dobré");
 define("RATELAN_VERYGOOD", "Veľmi dobré");
 define("RATELAN_EXCELLENT", "Vynikajúce");
-
-
-?>
+define("RATELAN_REFUSED_TOKEN_MISSING", "Váš hlas nebol započítaný, pretože odkaz neobsahoval bezpečnostný token. Hlasujte v hodnotiacom poli priamo na stránke, nie pomocou záložky v prehliadači alebo odkazu na inom webe.");

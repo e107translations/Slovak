@@ -22,6 +22,3 @@ define("LAN_NP_URLLAST", "Prejsť na poslednú stranu");
 define("LAN_NP_GOTO", "Prejsť na [x]. stranu");
 define("LAN_NP_URLCURRENT", "Aktuálne zobrazená");
 define("NP_CAPTION", "Strana [x] z [y]");
-
-
-?>

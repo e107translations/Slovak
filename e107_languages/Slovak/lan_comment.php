@@ -38,9 +38,6 @@ define("COMLAN_310", "S tým užívateľským menom nie je možné odoslať prí
 define("COMLAN_312", "Duplicitný komentár - nedá sa odoslať");
 define("COMLAN_313", "Lokalita");
 define("COMLAN_314", "moderovať komentáre");
-define("COMLAN_315", "Spätné odkazy");
-define("COMLAN_316", "Žiadne spätné odkazy pre tento príspevok.");
-define("COMLAN_317", "Priemerné sledovania");
 define("COMLAN_318", "Editovať komentáre");
 define("COMLAN_319", "Editovať");
 define("COMLAN_320", "Upraviť komentár");

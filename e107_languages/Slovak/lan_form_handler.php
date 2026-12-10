@@ -25,6 +25,5 @@ define("LAN_EFORM_013", "prejsť na zoznam");
 define("LAN_EFORM_014", "vytvoriť ďalší");
 define("LAN_EFORM_015", "editovať súčasný");
 define("LAN_EFORM_016", "Po odoslaní:");
-
-
-?>
+define("LAN_EFORM_COPY", "Kopírovať");
+define("LAN_EFORM_COPIED", "Skopírované");

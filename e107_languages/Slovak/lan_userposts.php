@@ -11,7 +11,7 @@
 |        $Author: Jimako $
 +---------------------------------------------------------------+
 */
-define("PAGE_NAME", "Príspevky užívateľa");
+if (!defined("PAGE_NAME")) { define("PAGE_NAME", "Príspevky užívateľa"); }
 define("UP_LAN_0", "Všetky príspevky fóra od [x]");
 define("UP_LAN_1", "Všetky komentáre od [x]");
 define("UP_LAN_2", "Vlákno");

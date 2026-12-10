@@ -11,6 +11,7 @@
 |        $Author: Jimako $
 +---------------------------------------------------------------+
 */
+if (!defined("PAGE_NAME")) { define("PAGE_NAME", "Email"); }
 define("LAN_EMAIL_1", "Od:");
 define("LAN_EMAIL_2", "IP adresa odosielateľa:");
 define("LAN_EMAIL_3", "Odoslané z");

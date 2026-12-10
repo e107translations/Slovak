@@ -14,8 +14,8 @@
 define("LAN_NEWS_1", "Článok len pre určených členov");
 define("LAN_NEWS_2", "Nemáte oprávnenie čítať tento článok");
 define("LAN_NEWS_9", "Je nastavený len titulok - <b>zobrazený bude len nadpis článku</b><br />");
-define("LAN_NEWS_10", "Tento článok je  <b>neaktívny</b> (nebude zobrazený na úvodnej stránke).");
-define("LAN_NEWS_11", "Tento článok je  <b>aktívny</b> (bude zobrazený na úvodnej stránke).");
+define("LAN_NEWS_10", "Tento článok je <b>neaktívny</b> (nebude zobrazený na úvodnej strane).");
+define("LAN_NEWS_11", "Tento článok je <b>aktívny</b> (bude zobrazený na úvodnej strane).");
 define("LAN_NEWS_12", "Komentáre sú <b>zapnuté</b>.");
 define("LAN_NEWS_13", "Komentáre sú <b>vypnuté</b>.");
 define("LAN_NEWS_14", "<br />Doba aktivácie:");
@@ -39,4 +39,4 @@ define("LAN_NEWS_464", "V tento deň nie sú žiadne články");
 define("LAN_NEWS_300", "Dňa");
 define("LAN_NEWS_307", "Spolu príspevkov v tejto kategórií:");
 define("LAN_NEWS_308", "Možno hľadáte niečo z článkov nižšie?");
-define("LAN_NEWS_309", "Tag");
+define("LAN_NEWS_309", "Štítok");

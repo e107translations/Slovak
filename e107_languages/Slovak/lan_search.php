@@ -11,7 +11,7 @@
 |        $Author: Jimako $
 +---------------------------------------------------------------+
 */
-define("PAGE_NAME", "Prehľadávať");
+if (!defined("PAGE_NAME")) { define("PAGE_NAME", "Prehľadávať"); }
 define("LAN_140", "Členovia");
 define("LAN_192", "Všetky kategórie");
 define("LAN_193", "Kalendár udalostí");
@@ -101,3 +101,4 @@ define("LAN_SEARCH_77", "Odoslané na stránke profilu");
 define("LAN_SEARCH_98", "Články");
 define("LAN_SEARCH_201", "Zmeňte svoju požiadavku na vyhľadávanie");
 define("LAN_SEARCH_202", "Režim pokročilého vyhľadávania");
+define("LAN_SEARCH_ADVANCED_ONE_TYPE_ONLY", "Ak chcete zobraziť rozšírené možnosti, zvoľte jeden typ vyhľadávania.");

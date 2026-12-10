@@ -16,6 +16,3 @@ define("LANMAILH_4", "Server odmietol adresu");
 define("LANMAILH_5", "Žiadna odpoveď zo servera");
 define("LANMAILH_6", "Nenájdený e-mailový server.");
 define("LANMAILH_7", " je správny.");
-
-
-?>
