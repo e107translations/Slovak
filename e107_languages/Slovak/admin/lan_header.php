@@ -10,11 +10,8 @@
 +---------------------------------------------------------------+
 */
 define("LAN_HEADER_01", "Admin Panel");
-define("LAN_HEADER_02", "Your server does not allow HTTP file uploads so it will not be possible for your users to upload avatars/files etc. To rectify this set file_uploads to On in your php.ini and restart your server. If you don't have access to your php.ini contact your hosts.");
+define("LAN_HEADER_02", "Váš server nepovoľuje nahrávanie súborov cez HTTP, takže vaši užívatelia nebudú môcť nahrávať avatary, súbory a pod. Nápravu dosiahnete nastavením file_uploads na On v súbore php.ini a reštartovaním servera. Ak nemáte prístup k php.ini, kontaktujte svojho poskytovateľa hostingu.");
 define("LAN_HEADER_03", "Váš server beží zo zapnutou reštrikciou basedir. Toto obmedzenie nepovolí HTTP upload súborov inde ako do hlavného adresára a mnoho skriptov v Správcovi súborov nebude pracovať správne.");
 define("LAN_HEADER_04", "Administrácia");
 define("LAN_HEADER_05", "jazyk použitý pre administráciu");
 define("LAN_HEADER_06", "Informácie o pluginoch");
-
-
-?>

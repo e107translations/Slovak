@@ -42,6 +42,3 @@ define("SEALAN_46", "Počet znakov v súhrne výsledku vyhľadávania");
 define("SEALAN_47", "Porovnať len celé slová:");
 define("SEALAN_48", "Toto nastavenie je možné použiť len v prípade, že metóda triedenia vyhľadávania je PHP. Ak vaša stránka využíva znakové jazyky (Čínštinu alebo Japonštinu) je nutné túto voľbu vypnúť.");
 define("SEALAN_49", "Ak vaša stránka obsahuje znakové jazyky (Čínštinu alebo Japonštinu), musíte použiť PHP metódu triedenia.");
-
-
-?>

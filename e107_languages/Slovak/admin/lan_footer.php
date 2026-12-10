@@ -29,6 +29,3 @@ define("FOOTLAN_17", "Kódovanie");
 define("FOOTLAN_18", "Téma webu");
 define("FOOTLAN_19", "Čas servera");
 define("FOOTLAN_20", "Stupeň zabezpečenia");
-
-
-?>

@@ -20,6 +20,8 @@ define("LAN_CHECK_16", "Originálny súbor");
 define("LAN_CHECK_17", "Počas pokusu o uloženie súboru došlo k problémom so zápisom.");
 define("LAN_CHECK_18", "Pre tento plugin/tému NIE SÚ dostupné jazykové súbory v štandardnom formáte.");
 define("LAN_CHECK_19", "Boli nájdené znaky, ktoré nie sú v UTF-8 kódovaní!");
+define("LAN_CHECK_PARSE_ERROR", "PHP nedokáže tento súbor spracovať, takže ho e107 v tejto podobe nemôže načítať: [x]");
+define("LAN_CHECK_PARSE_UNCHECKED", "Overenie nemohlo skontrolovať, či PHP dokáže tieto súbory spracovať, pretože PHP [x] na tomto serveri to nevie zistiť.");
 define("LAN_CHECK_20", "Generovať jazykový balíček");
 define("LAN_CHECK_21", "Znova skontrolovať");
 define("LAN_CHECK_23", "Počet nájdených chýb");
@@ -44,3 +46,4 @@ define("LANG_LAN_117", "Než  so svojím jazykovým balíčkom prispejete, mali 
 define("LANG_LAN_119", "Skontrolujte, či CORE_LC a CORE_LC2 majú v [x] hodnoty a skúste znova.");
 define("LANG_LAN_120", "Uistite sa, že v e107_config.php  používate defaultné názvy adresárov (eg. e107_languages/, e107_plugins/ atď.) a skúste to znova.");
 define("LANG_LAN_AGR", "Poznámka: Použitím týchto nástrojov súhlasíte so zdieľaním jazykových balíčkov s e107 komunitou.");
+define("LANG_LAN_REFUSED_TOKEN_MISSING", "Kontrola jazyka nebola spustená, pretože odkaz neobsahoval bezpečnostný token. Spustite ju zo zoznamu jazykových balíkov, nie zo záložky v prehliadači alebo z odkazu na inom webe.");

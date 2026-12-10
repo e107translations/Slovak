@@ -16,6 +16,3 @@ define("UDALAN_4", "Meno");
 define("UDALAN_6", "Heslo znovu");
 define("UDALAN_7", "Zmeniť heslo");
 define("UDALAN_8", "Aktualizovať heslo pre");
-
-
-?>

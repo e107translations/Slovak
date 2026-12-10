@@ -21,6 +21,3 @@ define("FRTLAN_PAGE_TITLE", "Úvodná stránka");
 define("FRTLAN_56", "zopakovať definíciu pre triedu:");
 define("FRTLAN_57", "Chyba software");
 define("FRTLAN_61", "Výber");
-
-
-?>

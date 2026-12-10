@@ -14,6 +14,3 @@ define("LAN_DOCS_SECTIONS", "Zobrazované sekcie:");
 define("LAN_DOCS_GOTOP", "Nahor");
 define("LAN_DOCS_ANSWER", "Odpoveď");
 define("LAN_DOCS_QUESTION", "Otázka");
-
-
-?>

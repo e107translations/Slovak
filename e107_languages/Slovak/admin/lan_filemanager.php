@@ -34,6 +34,3 @@ define("FMLAN_48", "Vybraté presuňte do");
 define("FMLAN_49", "Potvrďte presun vybratých súborov.");
 define("FMLAN_50", "Presunúť");
 define("FMLAN_51", "Neidentifikovaná chyba");
-
-
-?>

@@ -15,6 +15,3 @@ define("UGFLAN_5", "Text, ktorý sa má zobraziť pri aktivovanej údržbe");
 define("UGFLAN_6", "Nechajte prázdne pre zobrazenie prednastaveného textu.");
 define("UGFLAN_8", "Obmedziť prístup len na administrátorov");
 define("UGFLAN_9", "Obmedziť prístup len na hlavných administrátorov");
-
-
-?>

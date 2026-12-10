@@ -36,3 +36,4 @@ define("CACLAN_27", "Vyprázdniť pamäť prehliadača");
 define("CACLAN_28", "Medzipamäť JS/CSS");
 define("CACLAN_29", "Konsolidovať a ukladať do medzipamäte javaskriptové súbosy a css súbory štýlovania.");
 define("CACLAN_30", "Vyprázdniť medzipamäť JS/CSS");
+define("CACLAN_EMPTY_SOURCE", "Vyprázdniť medzipamäť zdrojového kódu");
